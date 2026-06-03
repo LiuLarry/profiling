@@ -1,0 +1,7 @@
+Step Id,Device_id,Name,Type,Accelerator Core,Start Time(us),Duration(us),Wait Time(us),Block Dim
+2,0,aclnnInplaceNormal_DSARandomNormal_DSARandomNormal,N/A,N/A,1780496548495777.360	,1581.78,0,0
+2,0,aclnnSoftmax_SoftmaxAiCore_SoftmaxV2,N/A,N/A,1780496548497589.540	,121.4,230.4,0
+3,0,aclnnInplaceNormal_DSARandomNormal_DSARandomNormal,N/A,N/A,1780496548498214.540	,1581.8,503.6,0
+3,0,aclnnSoftmax_SoftmaxAiCore_SoftmaxV2,N/A,N/A,1780496548499959.340	,122.18,163.0,0
+4,0,aclnnInplaceNormal_DSARandomNormal_DSARandomNormal,N/A,N/A,1780496548500512.520	,1581.8,431.0,0
+4,0,aclnnSoftmax_SoftmaxAiCore_SoftmaxV2,N/A,N/A,1780496548502246.980	,122.4,152.66,0

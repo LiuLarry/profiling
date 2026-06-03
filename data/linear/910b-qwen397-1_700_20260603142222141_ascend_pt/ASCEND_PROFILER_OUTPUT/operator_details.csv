@@ -1,0 +1,892 @@
+Name,Input Shapes,Call Stack,Host Self Duration(us),Host Total Duration(us),Device Self Duration(us),Device Total Duration(us),Device Self Duration With AICore(us),Device Total Duration With AICore(us)
+aten::randn,";
+;
+;
+;
+","/root/projects/profiling/profile_op.py(47): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",42.54,263.46,0,13.44,0,0
+aten::empty,";
+;
+;
+;
+;
+","/root/projects/profiling/profile_op.py(47): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",20.67,62.41,0,0,0,0
+empty_tensor,,"/root/projects/profiling/profile_op.py(47): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",41.74,41.74,0,0,0,0
+aten::normal_,"32,4096;
+;
+;
+","/root/projects/profiling/profile_op.py(47): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",128.93,158.51,0,13.44,0,0
+aclnnInplaceNormal,,"/root/projects/profiling/profile_op.py(47): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",29.58,29.58,13.44,13.44,0,0
+aten::empty,";
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(109): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",53.09,53.09,0,0,0,0
+aten::detach,"4096,4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/parameter.py(57): __new__;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(108): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",25.43,56.11,0,0,0,0
+detach,"4096,4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/parameter.py(57): __new__;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(108): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",30.68,30.68,0,0,0,0
+aten::empty,";
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(112): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",24.92,24.92,0,0,0,0
+aten::detach,4096,"/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/parameter.py(57): __new__;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(112): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",20.59,39.63,0,0,0,0
+detach,4096,"/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/parameter.py(57): __new__;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(112): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",19.04,19.04,0,0,0,0
+aten::uniform_,"4096,4096;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/init.py(573): kaiming_uniform_;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(124): reset_parameters;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(115): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",202042.95,202042.95,0,0,0,0
+aten::uniform_,"4096;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/init.py(72): _no_grad_uniform_;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/init.py(237): uniform_;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(128): reset_parameters;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(115): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",150.54,150.54,0,0,0,0
+aten::to,"4096,4096;
+;
+;
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",35.94,4476.6,0,0,0,0
+aten::_to_copy,"4096,4096;
+;
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",43.89,4440.66,0,0,0,0
+aten::empty_strided,";
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",43.89,74.46,0,0,0,0
+empty_tensor,,"/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",30.57,30.57,0,0,0,0
+aten::copy_,"4096,4096;
+4096,4096;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",4322.31,4322.31,0,0,0,0
+aten::_has_compatible_shallow_copy_type,"4096,4096;
+4096,4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(933): compute_should_use_set_data;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(958): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",33.31,33.31,0,0,0,0
+aten::_has_compatible_shallow_copy_type,"4096,4096;
+4096,4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(988): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",21.15,21.15,0,0,0,0
+aten::to,"4096;
+;
+;
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",39.15,215.49,0,0,0,0
+aten::_to_copy,"4096;
+;
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",35.32,176.34,0,0,0,0
+aten::empty_strided,";
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",36.43,61.54,0,0,0,0
+empty_tensor,,"/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",25.11,25.11,0,0,0,0
+aten::copy_,"4096;
+4096;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",79.48,79.48,0,0,0,0
+aten::_has_compatible_shallow_copy_type,"4096;
+4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(933): compute_should_use_set_data;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(958): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",25.56,25.56,0,0,0,0
+aten::_has_compatible_shallow_copy_type,"4096;
+4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(988): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",19.45,19.45,0,0,0,0
+aten::linear,"32,4096;
+4096,4096;
+4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(134): forward;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1786): _call_impl;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1775): _wrapped_call_impl;
+/root/projects/profiling/profile_op.py(51): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",58.06,310.95,0,107.1,0,107.1
+aten::t,"4096,4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(134): forward;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1786): _call_impl;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1775): _wrapped_call_impl;
+/root/projects/profiling/profile_op.py(51): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",49.46,109.96,0,0,0,0
+aten::transpose,"4096,4096;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(134): forward;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1786): _call_impl;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1775): _wrapped_call_impl;
+/root/projects/profiling/profile_op.py(51): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",29.95,60.5,0,0,0,0
+aten::as_strided,"4096,4096;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(134): forward;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1786): _call_impl;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1775): _wrapped_call_impl;
+/root/projects/profiling/profile_op.py(51): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",30.55,30.55,0,0,0,0
+aten::addmm,"4096;
+32,4096;
+4096,4096;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(134): forward;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1786): _call_impl;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1775): _wrapped_call_impl;
+/root/projects/profiling/profile_op.py(51): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",74.66,142.93,0,107.1,0,107.1
+empty_tensor,,"/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(134): forward;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1786): _call_impl;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1775): _wrapped_call_impl;
+/root/projects/profiling/profile_op.py(51): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",30.46,30.46,0,0,0,0
+aclnnAddmm,,"/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(134): forward;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1786): _call_impl;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1775): _wrapped_call_impl;
+/root/projects/profiling/profile_op.py(51): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",37.81,37.81,107.1,107.1,107.1,107.1
+aten::randn,";
+;
+;
+;
+","/root/projects/profiling/profile_op.py(47): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",30.06,206.14,0,13.36,0,0
+aten::empty,";
+;
+;
+;
+;
+","/root/projects/profiling/profile_op.py(47): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",16.79,39.81,0,0,0,0
+empty_tensor,,"/root/projects/profiling/profile_op.py(47): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",23.02,23.02,0,0,0,0
+aten::normal_,"32,4096;
+;
+;
+","/root/projects/profiling/profile_op.py(47): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",111.09,136.27,0,13.36,0,0
+aclnnInplaceNormal,,"/root/projects/profiling/profile_op.py(47): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",25.18,25.18,13.36,13.36,0,0
+aten::empty,";
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(109): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",49.1,49.1,0,0,0,0
+aten::detach,"4096,4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/parameter.py(57): __new__;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(108): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",22.86,49.91,0,0,0,0
+detach,"4096,4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/parameter.py(57): __new__;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(108): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",27.05,27.05,0,0,0,0
+aten::empty,";
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(112): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",30.48,30.48,0,0,0,0
+aten::detach,4096,"/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/parameter.py(57): __new__;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(112): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",19.71,38.16,0,0,0,0
+detach,4096,"/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/parameter.py(57): __new__;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(112): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",18.45,18.45,0,0,0,0
+aten::uniform_,"4096,4096;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/init.py(573): kaiming_uniform_;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(124): reset_parameters;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(115): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",201545.66,201545.66,0,0,0,0
+aten::uniform_,"4096;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/init.py(72): _no_grad_uniform_;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/init.py(237): uniform_;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(128): reset_parameters;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(115): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",161.27,161.27,0,0,0,0
+aten::to,"4096,4096;
+;
+;
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",35.5,4404.98,0,0,0,0
+aten::_to_copy,"4096,4096;
+;
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",48.81,4369.48,0,0,0,0
+aten::empty_strided,";
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",45.93,76.22,0,0,0,0
+empty_tensor,,"/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",30.29,30.29,0,0,0,0
+aten::copy_,"4096,4096;
+4096,4096;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",4244.45,4244.45,0,0,0,0
+aten::_has_compatible_shallow_copy_type,"4096,4096;
+4096,4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(933): compute_should_use_set_data;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(958): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",31.29,31.29,0,0,0,0
+aten::_has_compatible_shallow_copy_type,"4096,4096;
+4096,4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(988): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",19.12,19.12,0,0,0,0
+aten::to,"4096;
+;
+;
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",42.49,231.49,0,0,0,0
+aten::_to_copy,"4096;
+;
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",34.4,189.0,0,0,0,0
+aten::empty_strided,";
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",36.65,64.53,0,0,0,0
+empty_tensor,,"/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",27.88,27.88,0,0,0,0
+aten::copy_,"4096;
+4096;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",90.07,90.07,0,0,0,0
+aten::_has_compatible_shallow_copy_type,"4096;
+4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(933): compute_should_use_set_data;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(958): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",25.73,25.73,0,0,0,0
+aten::_has_compatible_shallow_copy_type,"4096;
+4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(988): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",18.68,18.68,0,0,0,0
+aten::linear,"32,4096;
+4096,4096;
+4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(134): forward;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1786): _call_impl;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1775): _wrapped_call_impl;
+/root/projects/profiling/profile_op.py(51): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",36.47,289.29,0,107.78,0,107.78
+aten::t,"4096,4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(134): forward;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1786): _call_impl;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1775): _wrapped_call_impl;
+/root/projects/profiling/profile_op.py(51): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",57.98,120.64,0,0,0,0
+aten::transpose,"4096,4096;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(134): forward;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1786): _call_impl;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1775): _wrapped_call_impl;
+/root/projects/profiling/profile_op.py(51): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",28.79,62.66,0,0,0,0
+aten::as_strided,"4096,4096;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(134): forward;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1786): _call_impl;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1775): _wrapped_call_impl;
+/root/projects/profiling/profile_op.py(51): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",33.87,33.87,0,0,0,0
+aten::addmm,"4096;
+32,4096;
+4096,4096;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(134): forward;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1786): _call_impl;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1775): _wrapped_call_impl;
+/root/projects/profiling/profile_op.py(51): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",71.64,132.18,0,107.78,0,107.78
+empty_tensor,,"/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(134): forward;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1786): _call_impl;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1775): _wrapped_call_impl;
+/root/projects/profiling/profile_op.py(51): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",27.99,27.99,0,0,0,0
+aclnnAddmm,,"/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(134): forward;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1786): _call_impl;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1775): _wrapped_call_impl;
+/root/projects/profiling/profile_op.py(51): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",32.55,32.55,107.78,107.78,107.78,107.78
+aten::randn,";
+;
+;
+;
+","/root/projects/profiling/profile_op.py(47): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",32.81,211.31,0,13.46,0,0
+aten::empty,";
+;
+;
+;
+;
+","/root/projects/profiling/profile_op.py(47): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",16.82,39.37,0,0,0,0
+empty_tensor,,"/root/projects/profiling/profile_op.py(47): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",22.55,22.55,0,0,0,0
+aten::normal_,"32,4096;
+;
+;
+","/root/projects/profiling/profile_op.py(47): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",114.21,139.13,0,13.46,0,0
+aclnnInplaceNormal,,"/root/projects/profiling/profile_op.py(47): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",24.92,24.92,13.46,13.46,0,0
+aten::empty,";
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(109): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",47.45,47.45,0,0,0,0
+aten::detach,"4096,4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/parameter.py(57): __new__;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(108): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",22.07,47.31,0,0,0,0
+detach,"4096,4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/parameter.py(57): __new__;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(108): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",25.24,25.24,0,0,0,0
+aten::empty,";
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(112): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",23.43,23.43,0,0,0,0
+aten::detach,4096,"/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/parameter.py(57): __new__;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(112): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",18.94,36.62,0,0,0,0
+detach,4096,"/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/parameter.py(57): __new__;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(112): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",17.68,17.68,0,0,0,0
+aten::uniform_,"4096,4096;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/init.py(573): kaiming_uniform_;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(124): reset_parameters;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(115): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",201565.62,201565.62,0,0,0,0
+aten::uniform_,"4096;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/init.py(72): _no_grad_uniform_;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/init.py(237): uniform_;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(128): reset_parameters;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(115): __init__;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",153.85,153.85,0,0,0,0
+aten::to,"4096,4096;
+;
+;
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",32.01,4403.05,0,0,0,0
+aten::_to_copy,"4096,4096;
+;
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",45.66,4371.04,0,0,0,0
+aten::empty_strided,";
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",44.81,74.57,0,0,0,0
+empty_tensor,,"/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",29.76,29.76,0,0,0,0
+aten::copy_,"4096,4096;
+4096,4096;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",4250.81,4250.81,0,0,0,0
+aten::_has_compatible_shallow_copy_type,"4096,4096;
+4096,4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(933): compute_should_use_set_data;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(958): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",32.11,32.11,0,0,0,0
+aten::_has_compatible_shallow_copy_type,"4096,4096;
+4096,4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(988): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",19.69,19.69,0,0,0,0
+aten::to,"4096;
+;
+;
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",38.73,225.22,0,0,0,0
+aten::_to_copy,"4096;
+;
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",33.86,186.49,0,0,0,0
+aten::empty_strided,";
+;
+;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",35.01,60.34,0,0,0,0
+empty_tensor,,"/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",25.33,25.33,0,0,0,0
+aten::copy_,"4096;
+4096;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(76): convert;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(957): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",92.29,92.29,0,0,0,0
+aten::_has_compatible_shallow_copy_type,"4096;
+4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(933): compute_should_use_set_data;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(958): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",26.08,26.08,0,0,0,0
+aten::_has_compatible_shallow_copy_type,"4096;
+4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(988): _apply;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch_npu/utils/_module.py(78): to;
+/root/projects/profiling/profile_op.py(48): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",25.38,25.38,0,0,0,0
+aten::linear,"32,4096;
+4096,4096;
+4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(134): forward;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1786): _call_impl;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1775): _wrapped_call_impl;
+/root/projects/profiling/profile_op.py(51): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",39.37,272.95,0,108.52,0,108.52
+aten::t,"4096,4096","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(134): forward;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1786): _call_impl;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1775): _wrapped_call_impl;
+/root/projects/profiling/profile_op.py(51): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",46.42,104.67,0,0,0,0
+aten::transpose,"4096,4096;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(134): forward;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1786): _call_impl;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1775): _wrapped_call_impl;
+/root/projects/profiling/profile_op.py(51): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",29.7,58.25,0,0,0,0
+aten::as_strided,"4096,4096;
+;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(134): forward;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1786): _call_impl;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1775): _wrapped_call_impl;
+/root/projects/profiling/profile_op.py(51): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",28.55,28.55,0,0,0,0
+aten::addmm,"4096;
+32,4096;
+4096,4096;
+;
+","/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(134): forward;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1786): _call_impl;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1775): _wrapped_call_impl;
+/root/projects/profiling/profile_op.py(51): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",70.73,128.91,0,108.52,0,108.52
+empty_tensor,,"/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(134): forward;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1786): _call_impl;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1775): _wrapped_call_impl;
+/root/projects/profiling/profile_op.py(51): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",27.11,27.11,0,0,0,0
+aclnnAddmm,,"/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/linear.py(134): forward;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1786): _call_impl;
+/usr/local/python3.11.14/lib/python3.11/site-packages/torch/nn/modules/module.py(1775): _wrapped_call_impl;
+/root/projects/profiling/profile_op.py(51): linear_op;
+/root/projects/profiling/profile_op.py(133): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",31.07,31.07,108.52,108.52,108.52,108.52

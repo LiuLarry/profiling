@@ -1,0 +1,232 @@
+Name,Input Shapes,Call Stack,Host Self Duration(us),Host Total Duration(us),Device Self Duration(us),Device Total Duration(us),Device Self Duration With AICore(us),Device Total Duration With AICore(us)
+aten::randn,";
+;
+;
+;
+","/root/projects/profiling/profile_op.py(25): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",92.98,332.59,0,99.7,0,0
+aten::empty,";
+;
+;
+;
+;
+","/root/projects/profiling/profile_op.py(25): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",21.75,65.27,0,0,0,0
+empty_tensor,,"/root/projects/profiling/profile_op.py(25): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",43.52,43.52,0,0,0,0
+aten::normal_,"1024,1024;
+;
+;
+","/root/projects/profiling/profile_op.py(25): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",139.93,174.34,0,99.7,0,0
+aclnnInplaceNormal,,"/root/projects/profiling/profile_op.py(25): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",34.41,34.41,99.7,99.7,0,0
+aten::randn,";
+;
+;
+;
+","/root/projects/profiling/profile_op.py(26): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",21.31,148.18,0,99.72,0,0
+aten::empty,";
+;
+;
+;
+;
+","/root/projects/profiling/profile_op.py(26): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",15.63,34.95,0,0,0,0
+empty_tensor,,"/root/projects/profiling/profile_op.py(26): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",19.32,19.32,0,0,0,0
+aten::normal_,"1024,1024;
+;
+;
+","/root/projects/profiling/profile_op.py(26): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",67.5,91.92,0,99.72,0,0
+aclnnInplaceNormal,,"/root/projects/profiling/profile_op.py(26): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",24.42,24.42,99.72,99.72,0,0
+aten::matmul,"1024,1024;
+1024,1024","/root/projects/profiling/profile_op.py(29): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",53.66,104.01,0,43.620000000000005,0,43.620000000000005
+empty_tensor,,"/root/projects/profiling/profile_op.py(29): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",22.72,22.72,0,0,0,0
+aclnnMatmul,,"/root/projects/profiling/profile_op.py(29): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",27.63,27.63,43.620000000000005,43.620000000000005,43.620000000000005,43.620000000000005
+aten::randn,";
+;
+;
+;
+","/root/projects/profiling/profile_op.py(25): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",23.99,161.87,0,99.72,0,0
+aten::empty,";
+;
+;
+;
+;
+","/root/projects/profiling/profile_op.py(25): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",16.28,41.35,0,0,0,0
+empty_tensor,,"/root/projects/profiling/profile_op.py(25): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",25.07,25.07,0,0,0,0
+aten::normal_,"1024,1024;
+;
+;
+","/root/projects/profiling/profile_op.py(25): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",71.39,96.53,0,99.72,0,0
+aclnnInplaceNormal,,"/root/projects/profiling/profile_op.py(25): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",25.14,25.14,99.72,99.72,0,0
+aten::randn,";
+;
+;
+;
+","/root/projects/profiling/profile_op.py(26): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",23.74,144.25,0,99.74,0,0
+aten::empty,";
+;
+;
+;
+;
+","/root/projects/profiling/profile_op.py(26): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",15.1,33.23,0,0,0,0
+empty_tensor,,"/root/projects/profiling/profile_op.py(26): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",18.13,18.13,0,0,0,0
+aten::normal_,"1024,1024;
+;
+;
+","/root/projects/profiling/profile_op.py(26): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",64.44,87.28,0,99.74,0,0
+aclnnInplaceNormal,,"/root/projects/profiling/profile_op.py(26): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",22.84,22.84,99.74,99.74,0,0
+aten::matmul,"1024,1024;
+1024,1024","/root/projects/profiling/profile_op.py(29): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",40.3,85.61,0,44.1,0,44.1
+empty_tensor,,"/root/projects/profiling/profile_op.py(29): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",19.99,19.99,0,0,0,0
+aclnnMatmul,,"/root/projects/profiling/profile_op.py(29): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",25.32,25.32,44.1,44.1,44.1,44.1
+aten::randn,";
+;
+;
+;
+","/root/projects/profiling/profile_op.py(25): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",26.49,171.96,0,99.72,0,0
+aten::empty,";
+;
+;
+;
+;
+","/root/projects/profiling/profile_op.py(25): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",16.5,37.86,0,0,0,0
+empty_tensor,,"/root/projects/profiling/profile_op.py(25): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",21.36,21.36,0,0,0,0
+aten::normal_,"1024,1024;
+;
+;
+","/root/projects/profiling/profile_op.py(25): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",82.54,107.61,0,99.72,0,0
+aclnnInplaceNormal,,"/root/projects/profiling/profile_op.py(25): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",25.07,25.07,99.72,99.72,0,0
+aten::randn,";
+;
+;
+;
+","/root/projects/profiling/profile_op.py(26): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",20.31,147.88,0,99.7,0,0
+aten::empty,";
+;
+;
+;
+;
+","/root/projects/profiling/profile_op.py(26): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",18.41,36.73,0,0,0,0
+empty_tensor,,"/root/projects/profiling/profile_op.py(26): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",18.32,18.32,0,0,0,0
+aten::normal_,"1024,1024;
+;
+;
+","/root/projects/profiling/profile_op.py(26): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",62.24,90.84,0,99.7,0,0
+aclnnInplaceNormal,,"/root/projects/profiling/profile_op.py(26): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",28.6,28.6,99.7,99.7,0,0
+aten::matmul,"1024,1024;
+1024,1024","/root/projects/profiling/profile_op.py(29): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",39.74,80.12,0,43.980000000000004,0,43.980000000000004
+empty_tensor,,"/root/projects/profiling/profile_op.py(29): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",20.14,20.14,0,0,0,0
+aclnnMatmul,,"/root/projects/profiling/profile_op.py(29): matmul_op;
+/root/projects/profiling/profile_op.py(130): <lambda>;
+/root/projects/profiling/profile_op.py(101): run_with_profiling;
+/root/projects/profiling/profile_op.py(158): <module>",20.24,20.24,43.980000000000004,43.980000000000004,43.980000000000004,43.980000000000004

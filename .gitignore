@@ -1,0 +1,16 @@
+# CANN profiling 二进制数据文件
+*.done
+*.complete
+*.log
+*.log.*
+
+# profiling 原始数据中的大二进制 slice 文件
+**/host/data/*.slice_*
+**/device_*/data/*
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store

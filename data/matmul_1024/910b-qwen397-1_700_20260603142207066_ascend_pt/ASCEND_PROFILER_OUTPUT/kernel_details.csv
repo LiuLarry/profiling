@@ -1,0 +1,13 @@
+Step Id,Device_id,Name,Type,Accelerator Core,Start Time(us),Duration(us),Wait Time(us),Block Dim
+2,0,aclnnInplaceNormal_DSARandomNormal_DSARandomNormal,N/A,N/A,1780496527217726.530	,99.7,0,0
+2,0,aclnnInplaceNormal_DSARandomNormal_DSARandomNormal,N/A,N/A,1780496527217884.730	,99.72,58.5,0
+2,0,aclnnMatmul_MatMulCommon_MemSet,N/A,N/A,1780496527218302.970	,6.1,318.52,0
+2,0,aclnnMatmul_MatMulCommon_MatMulV2,N/A,N/A,1780496527218316.410	,37.52,7.34,0
+3,0,aclnnInplaceNormal_DSARandomNormal_DSARandomNormal,N/A,N/A,1780496527218883.770	,99.72,529.84,0
+3,0,aclnnInplaceNormal_DSARandomNormal_DSARandomNormal,N/A,N/A,1780496527219049.590	,99.74,66.1,0
+3,0,aclnnMatmul_MatMulCommon_MemSet,N/A,N/A,1780496527219286.290	,6.72,136.96,0
+3,0,aclnnMatmul_MatMulCommon_MatMulV2,N/A,N/A,1780496527219293.030	,37.38,0.02,0
+4,0,aclnnInplaceNormal_DSARandomNormal_DSARandomNormal,N/A,N/A,1780496527219815.370	,99.72,484.96,0
+4,0,aclnnInplaceNormal_DSARandomNormal_DSARandomNormal,N/A,N/A,1780496527219984.830	,99.7,69.74,0
+4,0,aclnnMatmul_MatMulCommon_MemSet,N/A,N/A,1780496527220214.210	,6.16,129.68,0
+4,0,aclnnMatmul_MatMulCommon_MatMulV2,N/A,N/A,1780496527220220.390	,37.82,0.02,0

@@ -1,0 +1,7 @@
+Step Id,Device_id,Name,Type,Accelerator Core,Start Time(us),Duration(us),Wait Time(us),Block Dim
+2,0,aclnnInplaceNormal_DSARandomNormal_DSARandomNormal,N/A,N/A,1780496542474224.780	,13.44,0,0
+2,0,aclnnAddmm_MatMulCommon_MatMulV2,N/A,N/A,1780496542683619.980	,107.1,209381.76,0
+3,0,aclnnInplaceNormal_DSARandomNormal_DSARandomNormal,N/A,N/A,1780496542684395.060	,13.36,667.98,0
+3,0,aclnnAddmm_MatMulCommon_MatMulV2,N/A,N/A,1780496542893014.640	,107.78,208606.22,0
+4,0,aclnnInplaceNormal_DSARandomNormal_DSARandomNormal,N/A,N/A,1780496542893754.760	,13.46,632.34,0
+4,0,aclnnAddmm_MatMulCommon_MatMulV2,N/A,N/A,1780496543102345.880	,108.52,208577.66,0
